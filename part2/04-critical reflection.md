@@ -1,27 +1,51 @@
-## SE Code Reflection
+# 5 Critical Reflection
 
-Before applying the SE Code, we believed that the Code was used to check whether the software followed the ethical standard provided. However, applying the Code to the collection of contact information showed competing ethical responsibilities as improving the financial accessibility for borrowers by collecting contact information of non-users raised a privacy concern for these contacts that did not consent to the collection nor were aware of their information being collected. The Code never specifies which clause takes priority or whether the engineers should prioritise financial accessibility or prioritise the privacy of the individuals whose data is being collected without their knowledge and recognises that the standards can be in tension. 
+## 5.1 What Applying the SE Code Taught Us
 
-So professional engineers cannot rely on just the Code but must also use their own ethical judgement to decide on a solution that respects the rights of the contacts whilst still helping the borrowers. Also, professional software engineers must consider whether the risk to the indirect stakeholders (collected contacts) justify the benefits to the direct stakeholders (borrowers) and if there are alternative ways to achieve the same benefit with less risks. This shows how software engineers cannot simply follow established guidelines because certain legally acceptable decisions can still have ethical consequences.
+Before applying the SE Code, we expected to use it as a checklist for whether the software met an ethical standard. Applying it to the collection of contact information showed instead that its responsibilities can compete. Collecting contacts may widen access to credit for borrowers without payslips (Clause 1.07). It also takes data from people who neither agreed to the collection nor know about it (Clauses 3.12 and 3.13). As Section 4.2 shows, the Code's one priority rule, the public interest, does not separate the two sides, because both are members of the public.
 
-## Ethical Theory Comparison
+The other issues taught us something different. Issues 2 and 5 were not dilemmas. The Code's clauses on accuracy (6.07) and review (3.10, 6.08) gave a clear answer, and the hard part was establishing the facts from outside. Our own arithmetic on the lender's example (Section 3.2) did more than any clause to show that the "18%" label was misleading. We learned that the Code is most useful when the facts are settled, and least useful when, as in Issue 1, the facts are settled but the values conflict.
 
-Applying utilitarianism expanded our understanding of the issues because we realised that decisions benefitting one party (the borrowers) can negatively impact and risk the safety and privacy  of other people (the contacts). However, using utilitarianism the company can justify that it is acceptable if the benefits outweigh all the harms such as the loss of privacy.
+So professional engineers cannot rely on the Code alone. They must use their own judgement to find a design that respects the rights of contacts while still helping borrowers. They must ask whether the risk to indirect stakeholders, such as contacts, is justified by the benefit to direct stakeholders, such as borrowers, and whether the same benefit can be achieved with less risk. Being legally acceptable is not enough. Reading contacts already breaks Google's policy (Google, 2026), and it may conflict with the consent and notice principles of Malaysia's Personal Data Protection Act 2010 (ss. 6–7).
 
-Deontology reinforced our understanding that consent is not simply a way to prevent negative consequences, but also an ethical responsibility to respect an individual’s autonomy. Unlike utilitarianism, deontology strictly believes in respecting and judging actions based on ethical duties and principles whether they benefit the direct stakeholders or not.
+## 5.2 Limits of Our Method
 
-Both theories complement each other because utilitarianism evaluates the consequences while deontology establishes boundaries that should be respected. However, relying exclusively on either theory comes with limitations. Utilitarianism alone could allow the company to prioritise the benefits of the borrowers being able to get a loan by providing other individuals’ contact information while disregarding the violation of privacy of the contacts that were given by the borrower. Whereas deontology establishes duties, engineers must still actively consider how to preserve the benefits of alternative lending within those duties.
+Our evidence comes from outside the app: screenshots from one date, public documents and store listings. Our Part 2 plan included three steps that we did not carry out: signing up to record the Moneylending Agreement, coding store reviews for complaints, and retesting on iOS. <!-- TODO: give the reason these steps were not done --> As a result, Issue 2 rests on the lender's public example and not on a real agreement, Issue 3 covers Android only, and we have no direct evidence about how collected contacts are used. Our verdicts are therefore about design and documentation, not about proven harm, and we have tried to word them that way.
 
-## Reconciling Conflicting Perspectives
+## 5.3 Ethical Theory Comparison
 
-Hence, ethical decision-making needs to consider both the consequences of decisions and the rights of the stakeholders. Engineers must find alternative ways to achieve financial accessibility without compromising third-party autonomy. 
+Applying utilitarianism widened our view. A decision that benefits one group, the borrowers, can risk the privacy and safety of another, the contacts. Utilitarianism counts both groups. Applied as a rule across all lenders (Section 4.4), it rejects collecting whole address books, because some lenders will misuse the data and outsiders cannot tell which ones. Its weakness is that this conclusion depends on how harm and benefit are estimated. A lender that argued its own record was clean, and that contact data greatly improved scoring, could reach a different result under act utilitarianism.
 
-Ultimately the right for the contacts to express their consent before the data is collected needs to take priority. They can collect data by informing the nominated contacts and asking for consent before collection if absolutely necessary. Otherwise if the contact refuses consent, they should find other financial information that can be collected from the borrowers instead such as payment receipts. The company should also keep in mind to only collect information necessary for its stated purpose, for example, it could ask borrowers to nominate one emergency contact instead of accessing their entire address book. Without consent, they are violating their privacy and creating a risk of unwanted pressure from debt collectors.
+Deontology reinforced that consent is not just a way to prevent bad outcomes. It is a duty to respect each person's autonomy. Unlike utilitarianism, deontology judges an action by whether it respects people's rights, whether or not it benefits anyone. Its weakness is that it says little about how much of the borrower's own data is reasonable to use once consent is given.
 
-## Professional Responsibilities
+The two theories complement each other. Utilitarianism evaluates consequences, and deontology sets boundaries that should not be crossed. Relying on either alone has limits. Utilitarianism alone leaves contacts' privacy at the mercy of an estimate we could not make. Deontology alone sets the boundary but does not tell engineers how to keep the benefits of alternative lending within it.
 
-During system design and implementation, engineers should consider if the design could negatively affect stakeholders. They should not assume that following instructions or legal requirements is enough for fulfilling personal professional responsibilities. They should also independently judge whether the business objectives conflict with ethical principles. 
+## 5.4 Reconciling Conflicting Perspectives
 
-Indirect stakeholders should also be considered even when they are not directly involved in using the software because they can be affected by the decisions of direct stakeholders, in this case the potential for unwanted contact and debt-collection pressure despite not having any direct involvement in the loan agreement. 
+Ethical decision-making therefore needs to consider both the consequences of decisions and the rights of the people affected. Engineers must find other ways to widen access to credit without taking away third parties' control over their own information.
 
-Engineers should constantly monitor a system after it has been released and review the data collection so that it remains ethically responsible. They should also monitor whether the data practices collect more personal information than necessary and take action to correct the unethical practices instead of merely documenting them.
+The contacts' right to be told and to refuse must come first. Two separate functions need to be kept apart. For **scoring**, the lender should rely on the borrower's own data, used with the borrower's consent, such as payment receipts or financial SMS, and not on contacts. For **reaching a borrower who has moved**, the lender can ask for one named emergency contact instead of the whole address book. It should tell that person and let them refuse. Collecting only what each purpose needs keeps the benefit of the service and removes the risk of pressure from debt collectors on people who never borrowed.
+
+## 5.5 Professional Responsibilities
+
+During design and implementation, engineers should consider whether a design could harm any stakeholder. Following instructions or meeting legal requirements does not by itself fulfil their professional responsibilities, and they should judge independently whether business objectives conflict with ethical principles.
+
+Section 4.3 showed that many of these decisions belong to product or growth staff, not to the engineer. That does not leave the engineer without duties. Clause 3.10 still makes them responsible for reviewing the documents they work on. Clause 6.12 asks them to raise concerns with the people involved. Clause 2.09 allows them to act against the employer's interest when a higher ethical concern is at stake. Raising a concern is within an engineer's power even when the decision is not.
+
+Indirect stakeholders should also be considered, even though they never use the software, because the decisions of direct stakeholders affect them. In this case, contacts risk unwanted contact and debt-collection pressure despite having no part in the loan agreement.
+
+Finally, engineers should keep monitoring a system after release. Clause 6.08 asks them to take responsibility for "detecting, correcting, and reporting errors" in software and documents. Credit Xpress shows why. Its privacy policy was edited after release without fixing its known errors or updating its effective date (Section 3.5). Monitoring should check whether data practices collect more than is needed, and engineers should correct problems instead of merely documenting them.
+
+---
+
+# 6 Recommendations
+
+Combining the deontological floor with utilitarian limits above it (Section 4.6) gives a concrete redesign:
+
+1. Drop address-book collection, and do not request the contacts permission in either app.
+2. Keep one named emergency contact, tell that person they have been named, and let them refuse.
+3. Move location and other permission prompts after the loan terms are visible, and ask only once.
+4. Show the APR, calculated on the money actually outstanding, next to the daily rate on the home screen, and correct the "annualized 18%" claim.
+5. Use one tenure and one product description across the app, website and stores.
+6. Offer a sign-in route that does not need WhatsApp, such as SMS OTP, and make the licence and support reachable before sign-in.
+7. Review the privacy policies so that one text describes what each app actually does, and update the effective date whenever the text changes.
