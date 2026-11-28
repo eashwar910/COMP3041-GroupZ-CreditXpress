@@ -1,0 +1,75 @@
+# 6 Recommendations for Improving Ethical Standing
+
+Credit Xpress does not need to abandon alternative lending to improve its ethical standing. As Sections 3 and 4 show, the problem is not that the service lends to people without payslips, but how it collects data, presents loan terms, and maintains its public documents. Following the framework in Section 4.6, these recommendations set a deontological floor first: no data should be taken from people who have not been told and cannot refuse, and borrowers should not be treated merely as a means to conversion. Above that floor, utilitarian reasoning guides how to keep credit accessible for gig workers and market sellers while reducing harm to borrowers, their households, and non-users.
+
+---
+
+## 6.1 Drop Address-Book Collection and Require Consent for Emergency Contacts
+
+**Addresses:** Issue 1 (Clauses 1.03, 3.12, 3.13)
+
+Credit Xpress should remove whole-address-book collection from its scoring model and strip the contacts permission from both the Android and iOS apps, including CreditXpress Plus. As noted in Section 5.4, credit scoring and borrower recovery are two different functions and should be handled separately:
+
+* **For credit scoring:** Use only the borrower's own data, collected with their explicit consent. Financial SMS, e-wallet statements, or past repayment history can support scoring without pulling in third-party contact lists.
+* **For borrower recovery:** Keep a single named emergency contact entered manually by the borrower. Once submitted, the system should send an automated SMS to that person explaining why their number was given and providing a simple opt-out link to delete their record immediately.
+
+**Ethical grounding:** Under deontology (Section 4.5), taking data from unconsenting third parties violates the humanity formula and fails the universalisability test, even if no harassment takes place. Requiring notice and an opt-out for one emergency contact sets that deontological floor. Under rule utilitarianism (Section 4.4), ending bulk contact harvesting removes the risk of debt-collection pressure on friends and family (Akanji, Egele and Stringhini, 2026). It also brings the app in line with Google's personal-loan policy (Google, 2026) and the consent and notice principles of Malaysia's Personal Data Protection Act 2010 (ss. 6–7), without cutting off access for borrowers who lack payslips.
+
+---
+
+## 6.2 Show Accurate Pricing and Consistent Terms Before Application
+
+**Addresses:** Issue 2 (Clauses 1.06, 6.07)
+
+The home screen [Figure 5] should display the maximum Annual Percentage Rate (APR) calculated on the reducing balance, right next to the daily rate, along with total repayment and any fees or stamp duty. Credit Xpress should also audit its app, website, and store listings so that every channel states the same loan tenure, maximum amount, and product name. The "annualized 18%" claim should be corrected or removed unless the instalment maths actually stays within KPKT's 18% cap (Section 3.2). Finally, the terms should let borrowers read the full Moneylending Agreement and cancel without penalty before any funds are disbursed.
+
+**Ethical grounding:** Deontology requires respecting the borrower's rational agency. A borrower cannot give informed consent if the real cost is hidden until after cancellation is barred (Credit Xpress, 2026b). Utilitarianism supports the same change. Hiding the APR may improve short-term conversion, but the resulting debt distress harms borrowers and their households (Section 2) and weakens trust in licensed Malaysian lenders. Showing the APR on the home screen also meets Apple's disclosure rule (Apple, 2026, 3.2.2(ix)) and lets borrowers compare offers fairly.
+
+---
+
+## 6.3 Move Permission Prompts Into Context and Ask Only Once
+
+**Addresses:** Issue 3 (Clauses 1.02, 3.12)
+
+On Android, developers should stop triggering the approximate-location and notification prompts on first launch and when leaving the login page [Figures 1–4]. Instead, the app should ask for approximate location only when a user actively starts a loan application, with a short explanation limited to the purpose that actually applies at that moment (confirming Malaysia service-region eligibility). If the user says no, the app should degrade gracefully and let them keep browsing loan terms and FAQs, rather than repeating the prompt on an unrelated action and triggering Android's permanent denial state (Android Developers, 2026).
+
+**Ethical grounding:** From a deontological view, re-asking a user who just backed out of sign-in treats their refusal as an obstacle to wear down rather than a choice to respect. From a utilitarian view, delaying the request until after loan terms are visible still lets the lender screen out overseas applicants (Google, 2026), while protecting vulnerable users, such as someone borrowing for a medical emergency (Credit Xpress, 2026c), from feeling pressured into sharing scoring data before they can judge the product.
+
+---
+
+## 6.4 Remove the WhatsApp Barrier and Open Licence and Support Pre-Sign-In
+
+**Addresses:** Issue 4 (Clauses 1.06, 1.07)
+
+Credit Xpress should make two changes to the screens before sign-in:
+
+1. **Make verification and support public:** Tapping the "Licensed in Malaysia" badge [Figure 6] should open a screen showing Opg Capital Holdings' KPKT licence number (`WL3337/07/01-11/020227`), expiry date, and a link to verify it. Tapping the support icon should show contact details and FAQs without asking for a phone number. The company should also restore the "How to Resolve a Dispute" box removed from its website between 12 October and 2 November (Section 3.4) so borrowers know how to file a complaint with KPKT.
+2. **Add non-WhatsApp login options:** Offer standard SMS OTP and email sign-in alongside WhatsApp OTP [Figure 4] on both Android and iOS so users without WhatsApp are not locked out of applying or asking questions.
+
+**Ethical grounding:** Letting users check the licence and reach support before signing in satisfies deontology by allowing them to verify the lender before handing over personal data. Adding SMS OTP satisfies utilitarianism and Clause 1.07 by widening access for the excluded minority without losing the fraud-prevention benefits of OTP verification.
+
+---
+
+## 6.5 Review and Version-Control Privacy Policies Like Software
+
+**Addresses:** Issue 5 (Clauses 3.10, 6.08)
+
+To stop broken links, contradictions, and platform-mismatched text from reaching users, Credit Xpress's engineering and legal teams should treat privacy policies and terms as version-controlled artefacts:
+
+* **Maintain platform-specific policies:** Keep separate, reviewed policies for Android, iOS, and CreditXpress Plus so iOS users are not shown "Android runtime permissions" [Figure 8] and each document matches what that build actually collects.
+* **Run pre-release checks:** Add a mandatory QA check before every store update to confirm that data-processing domains do not return 404 errors, company registration numbers (`201801018808` vs `202101043135`) and office addresses match across channels, and contradictory statements on contact storage (Credit Xpress, 2026a) are fixed.
+* **Update effective dates on edits:** Change the policy's effective date and notify users whenever material terms or data-processing domains are edited, following section 11 of the company's own policy (Credit Xpress, 2026d).
+
+**Ethical grounding:** Under deontology, valid consent is not possible when the document a user relies on is wrong or contradicts itself. Under rule utilitarianism, putting a proper review process in place fulfils engineers' post-release duties under Clauses 3.10 and 6.08, and helps ensure that internal concerns raised under Clause 6.12 result in documented fixes rather than silent edits.
+
+---
+
+## 6.6 Summary of Recommendations
+
+| Recommendation | Target Issue & Clauses | Ethical Grounding | Concrete Action |
+|---|---|---|---|
+| **6.1** Drop address-book collection; add contact opt-out | Issue 1 (1.03, 3.12, 3.13) | Deontological floor (consent); Rule utilitarianism (prevent harassment) | Remove contacts permission; score using borrower's own data; notify single emergency contact with opt-out. |
+| **6.2** Show true APR and unify terms pre-application | Issue 2 (1.06, 6.07) | Deontology (rational agency); Utilitarianism (prevent debt distress) | Display reducing-balance APR and fees on home screen; align tenures across channels; allow pre-disbursement cancellation. |
+| **6.3** Context-driven, single-attempt permissions | Issue 3 (1.02, 3.12) | Deontology (respect refusal); Utilitarianism (protect vulnerable users) | Move location prompt to application start; degrade gracefully on denial instead of re-prompting on login exit. |
+| **6.4** Pre-sign-in licence/support and SMS OTP | Issue 4 (1.06, 1.07) | Deontology (transparency); Utilitarianism (widen access) | Link licence badge to KPKT details; open support before login; add SMS/email OTP; restore website dispute box. |
+| **6.5** Version-controlled policy QA and change logs | Issue 5 (3.10, 6.08) | Deontology (valid consent); Rule utilitarianism (accountability) | Separate iOS/Android policies; run pre-release checks on URLs and registration numbers; update effective dates on edits. |
