@@ -1,4 +1,4 @@
-# Introduction
+# 1 Introduction
 
 Credit Xpress is the app brand of Opg Capital Holdings Sdn Bhd, a moneylender licensed by Malaysia's Ministry of Housing and Local Government (KPKT) under licence WL3337/07/01-11/020227. It offers short, unsecured personal loans through iOS and Android apps and a website. In the app, loans run up to RM10,000, repaid in 3 - 6 instalments, at a stated "daily rate" of 0.05% [Figure 5].
 
@@ -6,7 +6,7 @@ The service targets people who need cash quickly and may struggle to borrow from
 
 Credit Xpress shows how app-based lending changes what a credit decision is built from. Instead of payslips, the website's privacy policy describes collecting location "for risk assessment and scoring", the whole address book, 12 months of financial SMS messages, installed apps and calendar entries (Credit Xpress, 2026a). The policy linked from the app stores is narrower: it covers SMS and calendar data, but reads device contacts only "If the app requests access to device contacts in a specific version", with "explicit consent" (Credit Xpress, 2026d). Research links this kind of collection to predatory lending (Pervez et al., 2026), including harassment that affects "both borrowers and their contacts" (Akanji, Egele and Stringhini, 2026). Credit Xpress is licensed and says it keeps to the legal cap of 18% a year, but a licence settles little: Akanji, Egele and Stringhini (2026) found widespread non-compliance among approved loan apps. That makes it a harder case. The question is not whether a scam is unethical, but whether a lawful lender's software treats its users, and the people around them, fairly.
 
-## What is new since Part 1
+## 1.1 What is new since Part 1
 
 Part 1 reported four issues: location requested before sign-up (A), repeated permission prompts (B), cost shown only as a daily rate (C), and a lender that cannot be checked or contacted without signing in (D). Re-checking the public channels on 2 November 2026 added three findings:
 
