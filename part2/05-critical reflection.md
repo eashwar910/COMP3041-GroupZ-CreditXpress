@@ -6,11 +6,11 @@ Before applying the SE Code, we expected to use it as a checklist for whether th
 
 The other issues taught us something different. Issues 2 and 5 were not dilemmas. The Code's clauses on accuracy (6.07) and review (3.10, 6.08) gave a clear answer, and the hard part was establishing the facts from outside. Our own arithmetic on the lender's example (Section 3.2) did more than any clause to show that the "18%" label was misleading. We learned that the Code is most useful when the facts are settled, and least useful when, as in Issue 1, the facts are settled but the values conflict.
 
-So professional engineers cannot rely on the Code alone. They must use their own judgement to find a design that respects the rights of contacts while still helping borrowers. They must ask whether the risk to indirect stakeholders, such as contacts, is justified by the benefit to direct stakeholders, such as borrowers, and whether the same benefit can be achieved with less risk. Being legally acceptable is not enough. Reading contacts already breaks Google's policy (Google, 2026), and it may conflict with the consent and notice principles of Malaysia's Personal Data Protection Act 2010 (ss. 6–7).
+So professional engineers cannot rely on the Code alone. They must use their own judgement to find a design that respects the rights of contacts while still helping borrowers. They must ask whether the risk to indirect stakeholders, such as contacts, is justified by the benefit to direct stakeholders, such as borrowers, and whether the same benefit can be achieved with less risk. Being legally acceptable is not enough. Reading contacts already breaks Google's policy (Google, 2026), and it may conflict with the consent and notice principles of Malaysia's Personal Data Protection Act 2010 (ss. 6–7). The company itself also claims PDPA protection. 
 
 ## 5.2 Limits of Our Method
 
-Our evidence comes from outside the app: screenshots from one date, public documents and store listings. Our Part 2 plan included three steps that we did not carry out: signing up to record the Moneylending Agreement, coding store reviews for complaints, and retesting on iOS. <!-- TODO: give the reason these steps were not done --> As a result, Issue 2 rests on the lender's public example and not on a real agreement, Issue 3 covers Android only, and we have no direct evidence about how collected contacts are used. Our verdicts are therefore about design and documentation, not about proven harm, and we have tried to word them that way.
+Our evidence comes from outside the app: screenshots from one date, public documents and store listings. Our Part 2 plan included three steps that we did not carry out: signing up to record the Moneylending Agreement, coding store reviews for complaints, and retesting on iOS. We did not complete these steps due to the time constraints of this project and possible security risks associated with signing up. As a result, Issue 2 rests on the lender's public example and not on a real agreement, Issue 3 covers Android only, and we have no direct evidence about how collected contacts are used. As we could not contact the company, the app's design choices are judged from statements published online. Some of these were captured later than our October to November evidence, so they may differ from what users saw earlier. Our verdicts are therefore about design and documentation, not about proven harm, and we have tried to word them that way.
 
 ## 5.3 Ethical Theory Comparison
 
@@ -36,16 +36,4 @@ Indirect stakeholders should also be considered, even though they never use the 
 
 Finally, engineers should keep monitoring a system after release. Clause 6.08 asks them to take responsibility for "detecting, correcting, and reporting errors" in software and documents. Credit Xpress shows why. Its privacy policy was edited after release without fixing its known errors or updating its effective date (Section 3.5). Monitoring should check whether data practices collect more than is needed, and engineers should correct problems instead of merely documenting them.
 
----
-
-# 6 Recommendations
-
-Combining the deontological floor with utilitarian limits above it (Section 4.6) gives a concrete redesign:
-
-1. Drop address-book collection, and do not request the contacts permission in either app.
-2. Keep one named emergency contact, tell that person they have been named, and let them refuse.
-3. Move location and other permission prompts after the loan terms are visible, and ask only once.
-4. Show the APR, calculated on the money actually outstanding, next to the daily rate on the home screen, and correct the "annualized 18%" claim.
-5. Use one tenure and one product description across the app, website and stores.
-6. Offer a sign-in route that does not need WhatsApp, such as SMS OTP, and make the licence and support reachable before sign-in.
-7. Review the privacy policies so that one text describes what each app actually does, and update the effective date whenever the text changes.
+Credit Xpress also shows that a company's public statements need checking against its own documents. This contradiction can be seen between what its website promises and what its policy says. Its website promises that users can "request data export or deletion any time via support" and that their data is "used only for loan processing & regulatory compliance, never sold for marketing" (Credit Xpress, 2026c). However, its privacy policy doesn't mention any deletion right except for children's data, and it lists promotional materials and research as purposes (Credit Xpress, 2026a) which contradicts "used only for loan processing". A routine comparison of these texts before release would have caught the difference. Engineers should treat this as part of their duty under Clause 6.08 to detect and correct errors in documents, not leave it to legal or marketing departments.
