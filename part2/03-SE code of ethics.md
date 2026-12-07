@@ -41,7 +41,7 @@ Clause 1.03 asks engineers to approve software only if it does not "diminish pri
 
 **Counterpoint:**
 
-An emergency contact is a normal feature, and lenders can reasonably want a way to reach a borrower who changes number. The store-linked policy refers to "explicit consent". We found no evidence of harassment and did not test for it.
+An emergency contact is a normal feature, and lenders can reasonably want a way to reach a borrower who changes number. The store-linked policy refers to "explicit consent". Store reviews allege aggressive collection calls to borrowers (Section 2), but none we read says that contacts were called, and we did not test for it.
 
 We also cannot tell from outside whether either app requests the banned contacts permission or only collects names through the emergency-contact form. The divergence is therefore about design and documentation, not about proven misuse.
 
@@ -63,6 +63,7 @@ The decisive point is that the people whose data is collected have no say at any
 - The website calculator displays RM300 profit on RM10,000 over 60 days alongside the statement "max 18% APR" (Credit Xpress, 2026c).
 - The company describes its pricing with statements including "See the exact profit upfront, before you commit" and "Full disclosure before you accept" (Credit Xpress, 2026c).
 - Apple requires loan apps to disclose the maximum APR (Apple, 2026), and its listing does.
+- On 6 December the Play listing's worked example read "1,000 RM × 0.05% × (91 / 365) = 45.50 RM". As written the formula gives RM0.12, and RM45.50 does not match 18% a year (RM44.88). The 2 November version had RM44.88 (OPG Capital Holdings, 2026b).
 - Tenure is "up to 91 days" in the app, "30 to 91 days" on the website, and 91 to 273 days in both stores. The website's download buttons now install CreditXpress Plus, a credit line of 91 to 365 days that the website's terms do not describe.
 - The terms bar cancellation after submission and say only that interest is "as stated in the Moneylending Agreement" (Credit Xpress, 2026b).
 
@@ -82,13 +83,15 @@ The company's own statements raise the standard against which its disclosures sh
 
 Under Clause 6.07 the test is whether a claim is misleading, not only whether it is false. A daily rate of 0.05% looks small, and the one figure that would let a borrower compare it with other credit products, the APR, is missing from the app home screen where they decide.
 
+The lender's own explanations are not reliable either. By 6 December the Play listing's worked example used a formula that gives RM0.12 and stated a result, RM45.50, that matches neither that formula nor 18% a year. A borrower who tries to check the price against the lender's example cannot do so.
+
 The channels also give different versions of the tenure. Clause 1.06 asks for fairness in public statements, and a borrower who compares channels cannot tell which offer applies.
 
-The daily-rate presentation and cancellation restriction may also be consistent with dark-pattern techniques. Presenting a small daily rate without an equivalent APR may reduce the prominence of the overall borrowing cost, while restricting cancellation after submission may make it difficult for users to reverse a decision. These features can be assessed against Brignull's dark-pattern taxonomy, particularly misleading interface presentation and obstruction. However, their presence alone does not establish deliberate manipulation. Intent cannot be proven from external observation.
+The daily-rate presentation and cancellation restriction may also be consistent with dark-pattern techniques. Presenting a small daily rate without an equivalent APR may reduce the prominence of the overall borrowing cost, while restricting cancellation after submission may make it difficult for users to reverse a decision. These features can be assessed against Brignull's (2023) dark-pattern taxonomy, particularly misleading interface presentation and obstruction. However, their presence alone does not establish deliberate manipulation. Intent cannot be proven from external observation.
 
 **Counterpoint:**
 
-Quoting a daily rate is common in short-term lending. The Moneylending Agreement may state the applicable APR and resolve some of the uncertainty. Our plan for Part 2 was to sign up and record that agreement, but we did not do it. We saw the home screen on 29 October only, and it may have changed since.
+Quoting a daily rate is common in short-term lending. The Moneylending Agreement may state the applicable APR and resolve some of the uncertainty. Our plan for Part 2 was to sign up and record that agreement. We decided against it, because signing up would have meant granting the app the data access this report questions, including contacts, SMS and location. We saw the home screen on 29 October only, and it may have changed since.
 
 The calculator and FAQ may also use a flat-rate presentation that reflects the lender's stated pricing convention. However, this does not remove the need to distinguish a flat rate from an effective APR when presenting the cost to borrowers.
 
@@ -96,17 +99,20 @@ The calculator and FAQ may also use a flat-rate presentation that reflects the l
 
 This is a divergence, not a partial one, because the lender's daily rate, advertised APR and worked examples require reconciliation. The problem is not simply that a correct figure is shown in the wrong place. The lender's own pricing claims promise full disclosure, yet the figures presented across its channels do not provide a consistent explanation of the borrowing cost. The APR disclosure in the stores is a point in the lender's favour, but the accuracy of the figure remains in question.
 
-## 3.3 Issue 3: Location Requested Before Any Terms Are Visible (Android)
+## 3.3 Issue 3: Location and Tracking Requested Before Any Terms Are Visible
 
-**Clauses:** 3.12 (respect privacy), 1.02 (moderate the interests of the engineer, employer and users with the public good).
+**Clauses:** 3.12 (respect privacy), 1.02 (moderate the interests of the engineer, employer and users with the public good), 1.06 (be fair and avoid deception in statements about software).
 
-**Claim:** The Android location prompts partly meet Clauses 3.12 and 1.02. The purpose is legitimate, but the timing and repetition do not adequately respect the user's choice.
+**Claim:** The pre-sign-in prompts on both platforms partly meet Clauses 3.12 and 1.02. The purpose is legitimate, but the timing and repetition do not adequately respect the user's choice. The iOS location prompt diverges from Clause 1.06, because what it tells the user contradicts the privacy policy.
 
 **Evidence:**
 
 - On Android the approximate-location prompt fires straight after the disclosure statement, and fires again on leaving the login page [Figures 1–4].
 - Android's guidance treats more than one Deny as a permanent denial (Android Developers, 2026).
 - A person who refuses twice has used every request the operating system allows before seeing any loan terms.
+- On a fresh iOS install on 6 December, the "allow tracking" prompt appeared on the launch screen and the location prompt over the home screen, both before sign-in [Figures 10, 11]. We did not check whether iOS repeats the prompt.
+- The iOS location prompt has precise location on by default, and says "When you close our application, we will no longer have your location information" [Figure 11]. The website policy says location is uploaded to the company's servers, with no retention period (Credit Xpress, 2026a).
+- One App Store review (17 October) says the iOS app also asks for gallery and contacts access (OPG Capital Holdings, 2026a).
 - The website policy says location is used for "loan processing & regulatory compliance" and "risk assessment and scoring" (Credit Xpress, 2026a).
 - The privacy policy does not mention in-app privacy settings through which users can review or manage their privacy preferences.
 - The policy does not establish a general retention period for information collected from users who begin the application process but never register.
@@ -121,6 +127,10 @@ Clause 3.12 is about respect, though, and respect includes timing. Asking before
 
 The repeated prompt may also constitute nagging, a recognised dark-pattern technique in which users are repeatedly asked to accept a permission or take an action after initially declining. The repeat on leaving the login page may pressure users to reconsider their refusal. However, we cannot establish whether this repetition is intentional or a technical error.
 
+iOS adds two requests the purpose does not explain. The tracking prompt asks to use the advertising identifier for "app-install attribution" and "advertising measurement" before the user has seen any loan [Figure 10]. The location prompt defaults to precise location, although screening for a Malaysian address needs only approximate location [Figure 11].
+
+Clause 1.06 is about what the user is told. The iOS prompt says "When you close our application, we will no longer have your location information", while the website policy says location is uploaded to the company's servers with no retention period (Credit Xpress, 2026a). The prompt is the one statement every user reads at the moment they decide, and it describes less collection than the policy does.
+
 Clause 1.02 asks engineers to balance the employer's interest with the users'. Collecting permission before the user has committed favours the lender's conversion rate, and the cost falls on the user. The website's first example use is a "Medical Emergency" (Credit Xpress, 2026c). A user in that position may be particularly unlikely to refuse a prompt that appears to stand between them and the loan.
 
 The absence of in-app privacy settings also limits users' ability to manage their preferences through the application itself. Although Android provides operating-system permission controls, these are not equivalent to an in-app mechanism that explains the company's processing and lets users manage their privacy choices.
@@ -129,15 +139,15 @@ The policy also does not establish what happens to information collected from in
 
 **Counterpoint:**
 
-Early checks can reduce wasted applications and screen out overseas users. Android prompts are a platform convention, and the repeat on leaving the login page may be a bug, not a strategy. We could not see why it fires.
+Early checks can reduce wasted applications and screen out overseas users. Permission prompts are a platform convention, and the repeat on leaving the login page may be a bug, not a strategy. We could not see why it fires. The iOS wording may mean only that the app stops tracking location once closed, not that data already uploaded is deleted. Read that way it is not false, but a user is unlikely to read it that way.
 
 The company also has stated purposes for location processing, so the collection is not necessarily unrelated to its service. The main concern is the timing of the request and the user's ability to make an informed choice before granting permission.
 
 The harm at this stage is to the user's choice, not their money.
 
-**Verdict: Partially meets**
+**Verdict: Partially meets 3.12 and 1.02; diverges from 1.06**
 
-The collection itself has a legitimate stated purpose. What fails is the timing and the lack of meaningful explanation at the point of permission. Under our rule this is partial: the information about the general purpose is available, but the request is placed where the user can least afford to refuse. Because we cannot show that the repeated prompt is intentional, we do not treat it as a deliberate attempt to manipulate users.
+The collection itself has a legitimate stated purpose. What fails is the timing and the lack of meaningful explanation at the point of permission. Under our rule this is partial: the information about the general purpose is available, but the request is placed where the user can least afford to refuse. Because we cannot show that the repeated prompt is intentional, we do not treat it as a deliberate attempt to manipulate users. The iOS wording is different. It is information shown where the user decides, and it contradicts the policy, which our rule treats as a divergence.
 
 ## 3.4 Issue 4: Licence and Support Only Behind a WhatsApp Sign-In
 
@@ -151,6 +161,8 @@ The collection itself has a legitimate stated purpose. What fails is the timing 
 - On iOS the app displays "Licensed in Malaysia" but the licence cannot be opened without signing in [Figure 6].
 - Inside the app, support is reachable only after sign-in [Figure 6].
 - The licence number is available on the website (Credit Xpress, 2026c).
+- KPKT's list of approved online lenders names only the "CreditXpress" app (KPKT, 2026), but the website's download buttons install CreditXpress Plus. The licensed address and the Play listings' address differ, and the website's registration number belongs to another company in two business directories (CreditScan, 2026a, 2026b).
+- Store reviews describe support that does not answer WhatsApp messages or email, and we saw no developer replies to reviews (OPG Capital Holdings, 2026a, 2026b, 2026c).
 - Between 12 October and 2 November the website removed its "How to Resolve a Dispute" box, which had explained how to file a complaint with KPKT.
 - A later website capture contains a "File a Complaint" link in the footer.
 
@@ -158,7 +170,7 @@ The collection itself has a legitimate stated purpose. What fails is the timing 
 
 Clause 1.07 asks engineers to consider "factors that can diminish access to the benefits of software". A single-channel sign-in is one such factor, and people without WhatsApp cannot apply or ask a question at all.
 
-Clause 1.06 asks for fairness in public statements. The "Licensed in Malaysia" badge is true, but it builds credibility while giving the user no way to test it in the app. That matters in a market where illegal loan apps are a known risk.
+Clause 1.06 asks for fairness in public statements. The "Licensed in Malaysia" badge is true, but it builds credibility while giving the user no way to test it in the app. That matters in a market where illegal loan apps are a known risk. Checking elsewhere is also harder than it looks: a user who looks up the licence finds a different app name and a different address from the ones they were given.
 
 The removal of the "How to Resolve a Dispute" box also weakens the website as an alternative route for users seeking complaint information. Although a later capture contains a "File a Complaint" footer link, the disappearance of the original dispute-resolution explanation still reduces the prominence of that information.
 
@@ -172,7 +184,7 @@ The exclusion affects a minority, but the Code asks us to consider the least emp
 
 **Verdict: Diverges on 1.07; partially meets 1.06**
 
-These two parts follow the same rule as Issues 2 and 3. The licence claim is correct and can be checked elsewhere, so it is a partial failure, like Issue 3. The sign-in shuts out one group entirely, which is a divergence however small the group. The fraud benefit of OTP does not need WhatsApp specifically, since SMS OTP could provide an alternative verification route.
+These two parts follow the same rule as Issues 2 and 3. The licence itself is real and can be checked on KPKT's list, so the claim is a partial failure, like Issue 3, although the mismatched records make it the weakest of our partial verdicts. The sign-in shuts out one group entirely, which is a divergence however small the group. The fraud benefit of OTP does not need WhatsApp specifically, since SMS OTP could provide an alternative verification route.
 
 ## 3.5 Issue 5: Privacy Documents That Are Not Reviewed or Corrected
 
@@ -286,7 +298,7 @@ The criticism is not that the app is a scam. It is that a licensed product makes
 |---|---|---|---|
 | 1. Third-party contact data | 3.12, 3.13, 1.03 | Diverges | Contacts cannot be told or object, and the documents do not establish a clear retention or deletion mechanism. |
 | 2. Price and terms presentation | 1.06, 6.07 | Diverges | The daily rate, advertised APR and worked examples require reconciliation; the tenure information also differs across channels. |
-| 3. Early location prompts (Android) | 3.12, 1.02 | Partially meets | Location has a legitimate stated purpose, but the timing and repetition undermine meaningful choice. |
-| 4. WhatsApp-only sign-in | 1.07; 1.06 | Diverges; partially meets | Users without WhatsApp are excluded, while the licence can be checked outside the app. |
+| 3. Location and tracking before sign-in | 3.12, 1.02; 1.06 | Partially meets; diverges | Location has a legitimate stated purpose, but the timing and repetition undermine meaningful choice; the iOS prompt contradicts the policy. |
+| 4. WhatsApp-only sign-in | 1.07; 1.06 | Diverges; partially meets | Users without WhatsApp are excluded, while the licence can be checked outside the app, where the records do not match. |
 | 5. Privacy documents not reviewed or corrected | 3.10, 6.08 | Diverges | Errors and contradictions survived an edit to the documents on which users rely when consenting. |
 

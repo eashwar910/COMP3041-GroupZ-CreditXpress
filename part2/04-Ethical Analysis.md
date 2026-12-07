@@ -42,7 +42,7 @@ The costs fall on several groups:
 - Borrowers carry the risk of pressure on their relationships, which Akanji, Egele and Stringhini (2026) link to this data.
 - Trust in licensed lenders falls if a licensed app looks like an illegal one.
 
-The difficulty is uncertainty in both directions. We found no evidence that Credit Xpress misuses the data, and no evidence of how much contact data adds to the borrower's own data, such as financial SMS, in predicting defaults.
+The difficulty is uncertainty in both directions. Store reviews allege aggressive collection calls to borrowers, but we found no evidence that Credit Xpress uses contact data in them, and no evidence of how much contact data adds to the borrower's own data, such as financial SMS, in predicting defaults.
 
 This is where the act and rule versions differ.
 
