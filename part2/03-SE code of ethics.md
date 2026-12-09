@@ -6,6 +6,16 @@ We test each issue against the ACM/IEEE Software Engineering Code of Ethics (ACM
 - **Partially meets:** The information is correct and available, but placed or timed so that a user is unlikely to use it.
 - **Meets:** Satisfies all the codes and neither of the above applies.
 
+Part 1 labelled its issues A–D. Part 2 regroups them into five issues:
+
+| Part 2 issue | Part 1 issue(s) |
+|---|---|
+| 1. Third-party contact data | D (emergency contacts); new store and policy evidence |
+| 2. Price and terms | C |
+| 3. Location and tracking before sign-in | A, B; new iOS evidence |
+| 4. WhatsApp-only sign-in, licence and support | D |
+| 5. Privacy documents not reviewed or corrected | D (poorly documented links); new policy evidence |
+
 ## 3.1 Issue 1: Data About People Who Never Agreed to It
 
 **Clauses:** 3.12 (respect the privacy of "those who will be affected"), 3.13 (use only data "derived by ethical and lawful means" and only "in ways properly authorized"), 1.03 (approve software only if it does not "diminish privacy").
@@ -63,6 +73,8 @@ The decisive point is that the people whose data is collected have no say at any
 - The website calculator displays RM300 profit on RM10,000 over 60 days alongside the statement "max 18% APR" (Credit Xpress, 2026c).
 - The company describes its pricing with statements including "See the exact profit upfront, before you commit" and "Full disclosure before you accept" (Credit Xpress, 2026c).
 - Apple requires loan apps to disclose the maximum APR (Apple, 2026), and its listing does.
+- Malaysian law caps interest on unsecured moneylending at 18% a year (Moneylenders Act 1951, s.17A), and an unsecured loan must use the Schedule J agreement form (Moneylenders (Control and Licensing) Regulations 2003).
+- On the website calculator, the daily rate and profit are the main figures, and "max 18% APR" appears only in small grey text under the title (Credit Xpress, 2026c).
 - On 6 December the Play listing's worked example read "1,000 RM × 0.05% × (91 / 365) = 45.50 RM". As written the formula gives RM0.12, and RM45.50 does not match 18% a year (RM44.88). The 2 November version had RM44.88 (OPG Capital Holdings, 2026b).
 - Tenure is "up to 91 days" in the app, "30 to 91 days" on the website, and 91 to 273 days in both stores. The website's download buttons now install CreditXpress Plus, a credit line of 91 to 365 days that the website's terms do not describe.
 - The terms bar cancellation after submission and say only that interest is "as stated in the Moneylending Agreement" (Credit Xpress, 2026b).
@@ -87,7 +99,15 @@ The lender's own explanations are not reliable either. By 6 December the Play li
 
 The channels also give different versions of the tenure. Clause 1.06 asks for fairness in public statements, and a borrower who compares channels cannot tell which offer applies.
 
-The daily-rate presentation and cancellation restriction may also be consistent with dark-pattern techniques. Presenting a small daily rate without an equivalent APR may reduce the prominence of the overall borrowing cost, while restricting cancellation after submission may make it difficult for users to reverse a decision. These features can be assessed against Brignull's (2023) dark-pattern taxonomy, particularly misleading interface presentation and obstruction. However, their presence alone does not establish deliberate manipulation. Intent cannot be proven from external observation.
+**Dark patterns.** The price presentation matches five named dark patterns:
+
+- **Pennies-a-day framing.** Gourville (1998) showed that restating a cost as a small daily amount leads people to compare it with small everyday spending, which makes them more willing to buy. "0.05% a day" invites that comparison. "18% a year" or "RM455 on RM10,000" does not. This is the clearest match, and a closer one than partitioned pricing (Morwitz, Greenleaf and Johnson, 1998), because the daily rate restates the whole cost over a shorter period.
+- **Hidden information.** The one figure that allows comparison, the APR, is absent from the in-app home screen where the borrower decides [Figure 5]. It appears only in the stores and the website FAQ.
+- **Interface interference.** Gray et al. (2018) define this as a user interface that privileges some actions or information over others. The website calculator shows the daily rate and profit as its main figures and puts "max 18% APR" in small grey text.
+- **Urgency.** "When life can't wait, we move fast" and "Apply in 5 minutes" push the borrower to decide quickly, which leaves less time to make the comparison the daily rate already makes hard (Section 2.1; Mathur et al., 2019).
+- **Obstruction.** Cancellation is barred once an application is submitted (Credit Xpress, 2026b), so a borrower who understands the price only later cannot undo the decision (Brignull, 2023).
+
+These patterns matter because the format of a price changes how much people borrow. In a field experiment with 1,441 US payday borrowers, Bertrand and Morse (2011) found that showing the cost in dollars, or as an APR, reduced borrowing, and the dollar cost had the largest effect. Presenting a loan's price is therefore not neutral. Matching a named pattern still does not prove that anyone intended to manipulate, and intent cannot be shown from outside.
 
 **Counterpoint:**
 
@@ -125,9 +145,9 @@ However, a legitimate purpose does not automatically justify requesting permissi
 
 Clause 3.12 is about respect, though, and respect includes timing. Asking before the user can judge the lender, and using up the user's only chances to say no, treats refusal as something to wear down.
 
-The repeated prompt may also constitute nagging, a recognised dark-pattern technique in which users are repeatedly asked to accept a permission or take an action after initially declining. The repeat on leaving the login page may pressure users to reconsider their refusal. However, we cannot establish whether this repetition is intentional or a technical error.
+The repeated prompt may also constitute nagging (Gray et al., 2018), a recognised dark-pattern technique in which users are repeatedly asked to accept a permission or take an action after initially declining. The repeat on leaving the login page may pressure users to reconsider their refusal. However, we cannot establish whether this repetition is intentional or a technical error.
 
-iOS adds two requests the purpose does not explain. The tracking prompt asks to use the advertising identifier for "app-install attribution" and "advertising measurement" before the user has seen any loan [Figure 10]. The location prompt defaults to precise location, although screening for a Malaysian address needs only approximate location [Figure 11].
+iOS adds two requests the purpose does not explain. The tracking prompt asks to use the advertising identifier for "app-install attribution" and "advertising measurement" before the user has seen any loan [Figure 10]. The location prompt defaults to precise location, although screening for a Malaysian address needs only approximate location [Figure 11]. iOS lets an app ask for approximate location by default, so the precise default is the developer's choice. This is a preselection: the more invasive option is switched on, and the user has to notice it to turn it off.
 
 Clause 1.06 is about what the user is told. The iOS prompt says "When you close our application, we will no longer have your location information", while the website policy says location is uploaded to the company's servers with no retention period (Credit Xpress, 2026a). The prompt is the one statement every user reads at the moment they decide, and it describes less collection than the policy does.
 
@@ -135,7 +155,7 @@ Clause 1.02 asks engineers to balance the employer's interest with the users'. C
 
 The absence of in-app privacy settings also limits users' ability to manage their preferences through the application itself. Although Android provides operating-system permission controls, these are not equivalent to an in-app mechanism that explains the company's processing and lets users manage their privacy choices.
 
-The policy also does not establish what happens to information collected from individuals who begin using the app but never complete registration. Such users may still generate information through their interactions with the application. Since no general retention period is specified for this situation, we cannot determine whether that information is retained after they leave or how long it remains stored.
+The policy also does not establish what happens to information collected from individuals who begin using the app but never complete registration. Such users may still generate information through their interactions with the application. Since no general retention period is specified for this situation, we cannot determine whether that information is retained after they leave or how long it remains stored. Malaysia's Personal Data Protection Act 2010 requires that personal data be kept no longer than its purpose needs (s.10, the Retention Principle). Location collected only to check eligibility has no purpose once a person decides not to apply.
 
 **Counterpoint:**
 

@@ -83,7 +83,21 @@ Store reviews describe calls "dozens of times a day", threats, and calls before 
 
 ---
 
-## 6.7 Summary of Recommendations
+## 6.7 Close the Regulatory Gap
+
+**Addresses:** Issue 1 (Clauses 3.12, 3.13); Issue 4 (Clause 1.06); the regulatory comparison in Section 1.1
+
+The recommendations above are for the company. Several issues persist, though, because no outside rule in Malaysia stops them:
+
+* **KPKT:** Publish permission limits for approved online lenders, following the Philippine and Indian rules (NPC, 2020; RBI, 2022): no access to contact lists, call logs or files, and location requested once, at application. List every app name an approved lender may distribute, so a borrower can check a sister app such as CreditXpress Plus.
+* **The Personal Data Protection Commissioner:** Issue guidance on the data of non-users in loan apps, since the PDPA's consent and notice principles (ss. 6–7) assume the data subject is the user.
+* **Google and Apple:** Treat a personal-loan app that declares Contacts as collected as a policy breach to check, since Google already bans the permission (Google, 2026). Review package names that use the names of banks unconnected to the developer.
+
+**Ethical grounding:** This follows the rule-utilitarian argument in Section 4. The question is what should be allowed for every lender, not only this one, and licences do not guarantee compliance (Akanji, Egele and Stringhini, 2026). A clear rule protects contacts without depending on each engineer raising a concern under Clause 6.12.
+
+---
+
+## 6.8 Summary of Recommendations
 
 | Recommendation | Target Issue & Clauses | Ethical Grounding | Concrete Action |
 |---|---|---|---|
@@ -93,3 +107,4 @@ Store reviews describe calls "dozens of times a day", threats, and calls before 
 | **6.4** Pre-sign-in licence/support, one identity and SMS OTP | Issue 4 (1.06, 1.07) | Deontology (transparency); Utilitarianism (widen access) | Link licence badge to KPKT details; open support before login; use one company identity and licensed app name everywhere; add SMS/email OTP; confirm the complaint route works before sign-in. |
 | **6.5** Version-controlled policy QA and change logs | Issue 5 (3.10, 6.08) | Deontology (valid consent); Rule utilitarianism (accountability) | Separate iOS/Android policies; run pre-release checks on URLs and registration numbers; update effective dates on edits; check website claims and details against the policy. |
 | **6.6** Collection rules that respect borrowers | Review evidence; Issue 1 (1.03, 3.12) | Deontology (borrower as an end); Rule utilitarianism (trust in licensed lending) | Cap call frequency; no calls before the due date; contact only the borrower and a consenting emergency contact; log contacts and answer complaints. |
+| **6.7** Close the regulatory gap | Issues 1, 4 (3.12, 3.13, 1.06) | Rule utilitarianism (a rule for every lender) | KPKT permission limits like the NPC and RBI rules; list all licensed app names; JPDP guidance on non-users' data; store enforcement of the contacts ban and bank-name package IDs. |

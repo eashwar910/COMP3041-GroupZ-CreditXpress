@@ -14,6 +14,11 @@
 | Credit reporting agencies, banks, e-wallets | Business partners | C | Receive or move borrower data and money | Credit Xpress (2026b) |
 | Advertising and analytics partners | Business partners | A | Third-party cookies report on promotions; AppsFlyer script read Facebook campaign IDs until late October; iOS app asks for the advertising identifier for attribution before sign-in | Credit Xpress (2026a); Internet Archive (2026); Figure 10 |
 | Regulators and other public bodies | Business partners | A, C | May receive data under the policy's disclosure clause | Credit Xpress (2026a) |
+| Personal Data Protection Commissioner (JPDP) | Indirect (regulator) | A, B, D | Enforces the PDPA 2010 over the contact, location and SMS data; investigated loan apps for copying contacts in 2020 | Personal Data Protection Act 2010; MyCERT (2020) |
+| Consumer Credit Commission (SKP) | Indirect (regulator) | C | Regulates debt collection under the Consumer Credit Act 2025 | New Straits Times (2026) |
+| Police | Indirect (enforcer) | C | Enforce the s.29B harassment offence that the reviews describe | Moneylenders Act 1951 |
+| AKPK | Indirect | C | Receives over-indebted borrowers; the website refers borrowers to it | Credit Xpress (2026c) |
+| Banks named in the package IDs | Indirect | D | Names used in `com.citibank.cimb.bsn` and `com.deutsche.pnb.cagaran` with no stated link | OPG Capital Holdings (2026b, 2026c) |
 | Emergency contacts and address-book contacts | Indirect | D | Data collected without their knowledge; may be contacted about someone else's debt | Figure 9; Credit Xpress (2026a); store data declarations |
 | Borrowers' households | Indirect | C | Share the cost of a debt that was hard to price | Credit Xpress (2026c) |
 | KPKT and the licensed-lending market | Indirect | C, D | Regulator's cap is the main price safeguard; trust in licensed apps depends on them looking different from illegal ones; reviewers already call this app "Ah Long" | The Vibes (2025); The Star (2023); store reviews |

@@ -49,6 +49,30 @@ The policy's wording points to two more groups. **Regulators and other public bo
 
 **KPKT and the licensed-lending market** are affected at one remove. The 18% cap is the main legal limit on price (The Vibes, 2025), and a daily rate makes it harder for borrowers to check. Licensed lenders also depend on looking different from illegal loan apps. A licensed app that collects contacts and puts its licence behind a login inside the app blurs that line. Consumer groups already report licensed moneylenders behaving like loan sharks (The Star, 2023), and reviewers using "Ah Long" for this app show that line already blurring.
 
+**Other public bodies** each cover a part of the problem that KPKT does not. The Personal Data Protection Commissioner (JPDP) enforces the Personal Data Protection Act 2010, which governs the contact, location and SMS data in Issues 1 and 3. In 2020 it opened investigations into loan apps that copied contacts, call logs and location (MyCERT, 2020). The Consumer Credit Commission (Suruhanjaya Kredit Pengguna, SKP), created by the Consumer Credit Act 2025, regulates debt collection as a credit service (New Straits Times, 2026). The police enforce section 29B, the harassment offence. AKPK, the debt-counselling agency set up by Bank Negara Malaysia, receives over-indebted borrowers, and the website itself points them there. The app's design creates the cases each of these bodies has to handle.
+
 ## 2.5 Fair reading
 
 Some of these effects have legitimate reasons. A Malaysia-only lender needs to screen out overseas applicants, and approximate location is not banned for loan apps (Google, 2026). Credit-report checks are a normal and lawful step. An emergency contact can help a lender reach a borrower who has changed number. The concern is that the people who bear the costs are not the ones who choose. Prospective borrowers decide before they have information, and contacts are not asked at all. The review evidence also needs a fair reading. Unhappy borrowers are more likely to write reviews, and the company's own blog warns that scammers pose as Credit Xpress by phone and WhatsApp (Credit Xpress, 2026f), so some of the calls described may not have come from it.
+
+## 2.6 How the company justifies its choices
+
+The company has published no statement explaining its design. Its reasons have to be read from its own prompts, policies, website and store listings. Table 2.1 sets each choice beside the reason the company gives and whether that reason covers the choice.
+
+**Table 2.1: the company's stated reasons for its design choices**
+
+| Choice | Company's stated reason | Does the reason cover the choice? |
+|---|---|---|
+| Location requested before sign-up (Android) | Disclosure statement: to "confirm service-region eligibility, support loan application review, prevent regional fraud, detect abnormal account access, and protect account security" [Figure 1] | Partly. Only eligibility can apply before an account exists, and it needs approximate location only. No document explains why the request comes **before** the user can see the loan terms. |
+| Location prompt repeated on leaving the login page | None found | No. Nothing in the app or policies explains a second request. It may be a bug. |
+| Precise location on by default (iOS) | iOS prompt: to "determine if [users] are within our service area" [Figure 11] | No. A service-area check needs only approximate location. The same prompt says location is not kept after the app closes, which the website policy contradicts (Credit Xpress, 2026a). |
+| Tracking (advertising identifier) requested before sign-in (iOS) | "app-install attribution, advertising measurement, fraud prevention, and service analytics" [Figure 10] | Weakly. Three of the four purposes serve the company's marketing. Fraud prevention does not need a request before an account exists. |
+| Daily rate shown instead of APR in the app | Website: "Daily rate: 0.05% (annualized 18%, KPKT legal cap)"; "See the exact profit upfront, before you commit"; "Full disclosure before you accept" (Credit Xpress, 2026c) | No. The company's own promise of "full disclosure" sets the standard. 0.05% a day is 18.25% a year as a flat rate, and more on the reducing balance (Section 3.2). |
+| Device data used for scoring (SMS, installed apps, location) | "No payslip or bank-statement upload is required"; "built for the gig drivers, market sellers, dual-income families" (Credit Xpress, 2026c) | Partly. This is a real access benefit (Clause 1.07). It explains the borrower's own data, not the contacts of other people. |
+| Contacts collected | Store-linked policy: only "If the app requests access to device contacts in a specific version", with "explicit consent" (Credit Xpress, 2026d) | No. The consent is the borrower's. The contacts themselves are not asked (Section 3.1). |
+| WhatsApp-only sign-in | None stated | Not stated. OTP limits fraud, but SMS OTP would do the same (Section 3.4). |
+| Licence and support only after sign-in | None stated. The website shows the licence number (Credit Xpress, 2026c) | Partly. A careful user can check the website, but the records found there do not match (Section 1.2). |
+| Collection calls | Terms: the company or "appointed third parties" will contact borrowers about missed payments (Credit Xpress, 2026b). Blog: scammers impersonate the company (Credit Xpress, 2026f) | Partly. The blog is a real alternative explanation for some of the calls, but it does not explain calls before the due date. |
+| Data use | Homepage: data used "only for loan processing & regulatory compliance" (Credit Xpress, 2026c) | No. The privacy policy also lists promotional and third-party marketing purposes (Section 3.5.3). |
+
+The pattern is that the company explains **why** it collects data but never **when** or **how much**. Each stated purpose is plausible in general, but none justifies the specific timing, scope or presentation that Section 3 questions. We did not ask the company directly, so it may hold reasons it has not published.
