@@ -13,6 +13,7 @@ This report shows that the app disregards user privacy, app transparency, and us
 
 ## Contents
 
+### Part 1
 - [Introduction](part1/01-introduction.md)
 - [Methods](part1/02-method.md)
 - [Findings](part1/03-findings.md)
@@ -24,7 +25,18 @@ This report shows that the app disregards user privacy, app transparency, and us
 
 
 
-## Part 2
+### Part 2
 
-- Full Part 2 Report: submitted separately as a Word document.
-- The longer working sections it was condensed from: [Introduction](part2/01-introduction.md), [Stakeholders](part2/02-stakeholders.md), [SE Code analysis](part2/03-SE%20code%20of%20ethics.md), [Ethical theories](part2/04-Ethical%20Analysis.md), [Critical reflection](part2/05-critical%20reflection.md), [Recommendations](part2/06-recommendations.md), [Appendix A](part2/appendix-a-stakeholders.md), [Appendix B](part2/appendix-b-figures.md), [References](part2/references.md).
+Full Part 2 Report is submitted separately as a PDF:
+- [Ethics_GroupZ_Final_Report](Ethics_CW_final_report.pdf)
+
+The longer working sections it was condensed from:
+-  [Introduction](part2/01-introduction.md)
+-  [Stakeholders](part2/02-stakeholders.md)
+-  [SE Code analysis](part2/03-SE%20code%20of%20ethics.md)
+-  [Ethical theories](part2/04-Ethical%20Analysis.md)
+-  [Critical reflection](part2/05-critical%20reflection.md)
+-  [Recommendations](part2/06-recommendations.md)
+-  [Appendix A](part2/appendix-a-stakeholders.md)
+-  [Appendix B](part2/appendix-b-figures.md)
+-  [References](part2/references.md)
